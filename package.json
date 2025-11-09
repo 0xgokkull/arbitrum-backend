@@ -1,0 +1,24 @@
+{
+  "name": "x402-image-gallery-demo",
+  "version": "1.0.0",
+  "description": "X402 payment protocol demo with MetaMask and USDC payments",
+  "type": "module",
+  "scripts": {
+    "demo": "node demo-server.js",
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.80.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "ethers": "^6.15.0",
+    "express": "^4.21.2",
+    "viem": "^2.38.6",
+    "x402-express": "^0.7.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.0"
+  }
+}
